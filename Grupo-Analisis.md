@@ -1,1 +1,1 @@
-Welcome to the UpraAnalisis.github.io wiki!
+Welcome to the UpraAnalisis
